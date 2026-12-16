@@ -20,16 +20,9 @@
 ## Installation
 
 1. Clone the repository:
-   ```bash
-   git clone https://github.com/gnana1907/Speak2Order.git
-   cd Speak2Order
-   ```
 
 2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
+  
 3. Set up environment variables:
    Create a `.env` file in the root directory and configure necessary variables (e.g., `SECRET_KEY`, `MONGO_URI`, `FLASK_PORT`).
 
